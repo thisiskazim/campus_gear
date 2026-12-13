@@ -50,8 +50,11 @@ flutter --version
 ```
 
 ## Ekran Görüntüleri
-[screenshots](./screenshots/image2.png) 
-[screenshots](./screenshots/image1.png) 
-[screenshots](./screenshots/image4.png) 
-[screenshots](./screenshots/image3.png) 
+
+<p align="center">
+  <img src="./screenshots/image2.png" width="220" />
+  <img src="./screenshots/image1.png" width="220" />
+  <img src="./screenshots/image4.png" width="220" />
+  <img src="./screenshots/image3.png" width="220" />
+</p>
 
